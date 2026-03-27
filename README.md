@@ -6,7 +6,7 @@ The agent templates are based on the workflow described by Stavros Korokithakis 
 
 ## Installation
 
-Copy the contents of `.copilot/agents/` into your project's `.copilot/agents/` directory. Copilot CLI picks them up automatically on next launch.
+Copy the contents of `.github/agents/` into your project's `.github/agents/` directory. Copilot CLI picks them up automatically on next launch.
 
 ## Agents
 
